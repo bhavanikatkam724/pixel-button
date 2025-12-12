@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Button Playground",
+  "description": "A retro-styled pixel art button generator and playground using React and Tailwind CSS.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Button Playground</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              pixel: ['"Press Start 2P"', 'cursive'],
+              console: ['"VT323"', 'monospace'],
+            },
+            colors: {
+              retro: {
+                bg: '#f0f0f0',
+                dark: '#2d2d2d',
+                primary: '#4f46e5', // Indigo
+                accent: '#ec4899', // Pink
+                success: '#22c55e', // Green
+                warning: '#eab308', // Yellow
+                danger: '#ef4444', // Red
+              },
+            },
+            boxShadow: {
+              'pixel': '4px 4px 0px 0px rgba(0,0,0,1)',
+              'pixel-sm': '2px 2px 0px 0px rgba(0,0,0,1)',
+              'pixel-lg': '6px 6px 0px 0px rgba(0,0,0,1)',
+            }
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Custom scrollbar for that retro feel */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #2d2d2d;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4f46e5;
+        border: 2px solid #2d2d2d;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ec4899;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.1/",
+    "react/": "https://esm.sh/react@^19.2.1/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-100 text-gray-900">
+    <div id="root"></div>
+  </body>
+</html>
